@@ -1,0 +1,25 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Drishti Mehta
+Roll Number: 2601010158
+Date: Fri Dec  4 22:41:56 IST 2026
+
+CPU INFORMATION:
+Apple M5
+10
+
+MEMORY INFORMATION:
+The system has 17179869184 (1048576 pages with a page size of 16384).
+
+Stats: 
+Pages free: 19223 
+Pages purgeable: 88951 
+
+TOP 3 PROCESSES BY CPU USAGE:
+_coreaudiod        179   8.4  0.3 435326592  56592   ??  Ss   11Oct26  56:41.46 /usr/sbin/coreaudiod
+drishtimehta     58826   3.8  1.3 442058512 210928   ??  Ss    8:03PM   1:32.41 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+drishtimehta     61049   3.1  6.9 509187232 1151696   ??  Ss   10:22PM   1:47.69 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+_windowserver      168   2.6  0.9 437082752 144432   ??  Ss   11Oct26 755:17.92 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+
+Report generated successfully.
